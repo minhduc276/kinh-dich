@@ -55,7 +55,7 @@ summary{cursor:pointer;font-weight:600;min-height:32px}
 .row>summary svg{width:30px}
 .row .d{font-weight:600}.row .q{font-weight:400}.row .d small{display:block;color:var(--mute);font-weight:400;font-size:13px}
 .row.good{border-left:4px solid var(--jade)}.row.bad{opacity:.82}
-.row.two>summary{grid-template-columns:minmax(0,9em) 68px minmax(0,1fr) auto}.duo{display:flex;gap:8px}
+.row.two>summary{grid-template-columns:minmax(0,9em) 68px minmax(0,1fr) auto}.duo{display:flex;gap:8px}.que{align-items:flex-start;flex-basis:280px}.que svg{width:56px}.que b{font-family:"Noto Serif",serif;font-size:16px}.que div{font-size:15px}
 .row>div{padding:0 0 14px}
 .chk{display:flex;align-items:center;gap:8px;font-weight:400}.chk input{min-height:auto;width:20px;height:20px}
 @media(max-width:600px){.row>summary{grid-template-columns:minmax(0,1fr) 26px auto}.row.two>summary{grid-template-columns:minmax(0,1fr) 60px auto}.row>summary .q{grid-column:1/-1;order:5;font-size:14px;color:var(--mute)}}
@@ -85,7 +85,7 @@ th,td{padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}th
   <summary>Cách lập quẻ trên trang này</summary>
   <p><span class="k">Quẻ năm (số mệnh)</span>: thượng quái = năm + tháng + ngày, hạ quái = năm + tháng + ngày + giờ, hào động = tổng hạ quái chia 6 lấy dư. <span class="k">Quẻ tháng</span>: thượng quái = năm, hạ quái = năm + tháng, hào động = (năm + tháng) chia 6 lấy dư. <span class="k">Quẻ ngày</span> (dùng ngày dương lịch, không đổi sang âm): thượng quái = năm + tháng, hạ quái = năm + tháng + ngày, hào động = (năm + tháng + ngày) chia 6 lấy dư. <span class="k">Quẻ giờ</span>: thượng quái = năm + tháng + ngày, hạ quái = năm + tháng + ngày + giờ, hào động = tổng hạ quái chia 6 lấy dư. Năm lấy nguyên số (ví dụ 1990). Giờ lấy theo 24 giờ (0h–1h là 0, 8h–9h là 8).</p>
   <p>Khung phương pháp lấy từ Mai Hoa Dịch Số (Thiệu Khang Tiết): cộng số rồi chia 8 lấy quái, chia 6 lấy hào động; luận quẻ chủ, hỗ, biến và Thể – Dụng. Sách gốc dùng âm lịch; trang này dùng dương lịch theo yêu cầu. Cách xếp loại tốt, xấu và lời luận 64 quẻ là bản tóm tắt tự soạn.</p>
-  <p><span class="k">Luận 12 tháng:</span> quẻ đơn của tháng = (tháng + năm) chia 8 lấy dư, rồi đặt lên trên thượng quái và hạ quái của quẻ mệnh để ra hai quẻ cho nửa đầu và nửa sau tháng. Thể là quái bản mệnh, Dụng là quẻ đơn của tháng.</p>
+  <p><span class="k">Luận 12 tháng:</span> quẻ đơn của tháng = (tháng + năm) chia 8 lấy dư, rồi đặt lên trên thượng quái và hạ quái của quẻ mệnh để ra hai quẻ, luận chung cho cả tháng. Thể là quái bản mệnh, Dụng là quẻ đơn của tháng.</p>
   <p><span class="k">Luận 10 năm:</span> thượng quái = năm mốc thập kỷ (ví dụ 2020), hạ quái = năm xem, hào động = (năm mốc + năm xem) chia 6 lấy dư. Dư 0 thì lấy 8 (hoặc 6). Số quái theo Tiên Thiên: Càn 1, Đoài 2, Ly 3, Chấn 4, Tốn 5, Khảm 6, Cấn 7, Khôn 8.</p>
   <p>Quẻ có hào động là <span class="k">Dụng</span>, quẻ còn lại là <span class="k">Thể</span> (bản thân). Dụng sinh Thể là đại cát, Thể khắc Dụng là cát, tỷ hòa là thuận, Thể sinh Dụng là hao tổn, Dụng khắc Thể là hung.</p>
   <p class="note">Sinh từ 23 giờ được tính giờ Tý nhưng vẫn giữ ngày cũ. Nội dung chỉ để tham khảo và chiêm nghiệm.</p>
@@ -94,7 +94,7 @@ th,td{padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}th
 </main>
 <section class="band tool" id="muoi-hai-thang"><div class="wrap">
  <h2>Luận 12 tháng trong năm</h2>
- <p class="lead">Nhập năm dương lịch cần xem. Quẻ đơn của mỗi tháng = (tháng + năm) chia 8 lấy dư. Quẻ đơn này được ghép với quẻ mệnh của bạn: đặt trên thượng quái của mệnh ra quẻ nửa đầu tháng, đặt trên hạ quái ra quẻ nửa sau tháng. Bấm vào một tháng để xem chi tiết.</p>
+ <p class="lead">Nhập năm dương lịch cần xem. Quẻ đơn của mỗi tháng = (tháng + năm) chia 8 lấy dư. Quẻ đơn này được ghép với quẻ mệnh của bạn: đặt lên trên thượng quái và hạ quái của mệnh ra hai quẻ, rồi luận chung hai quẻ cho cả tháng. Bấm vào một tháng để xem chi tiết.</p>
  <form id="fmt"><label>Năm cần xem<input type="number" id="mty" min="1900" max="2100" required></label><button type="submit">Xem 12 tháng</button></form>
  <div id="mtout" class="rows"></div>
 </div></section>
@@ -298,17 +298,30 @@ function luanNam(bm,Y){const T=TRI,yt=mod(Y,8),ph=ghepMenh(bm,yt,"Giai đoạn �
  ${cards}
  <article class="year" style="display:block"><h3>Kết luận năm ${Y}</h3><p>${kl} ${xu}</p>
  <p><span class="k">Đầu năm</span> theo quẻ ${a.hx[3]}, ${a.td[1].split(" (")[0].toLowerCase()}. <span class="k">Về sau</span> theo quẻ ${b.hx[3]}, ${b.td[1].split(" (")[0].toLowerCase()}.</p></article>`}
-function luanThang(bm,Y){const T=TRI,ds=Array.from({length:12},(_,i)=>{const m=i+1,q=mod(m+Y,8),ph=ghepMenh(bm,q,"Nửa đầu tháng","Nửa sau tháng"),tot=ph[0].v+ph[1].v;
-  return{m,q,ph,tot,lv:tot>=9?["Thuận lợi","t-good"]:tot>=6?["Bình ổn","t-mid"]:["Cần thận trọng","t-bad"]}});
+// Luận chung các quẻ của một tháng (hai quẻ, hoặc một quẻ khi bản mệnh là quẻ thuần) cho cả tháng
+function luanChung(qs,q,m,lv){const T=TRI,y=p=>esc(p.hx[5].split(".")[0].toLowerCase()),[a,b]=qs;
+ const the=qs.map(p=>`<p><span class="k">Quẻ tháng với ${b?p.vt:"hai quái"} của mệnh: ${p.td[1]}.</span> ${p.td[2]} <span class="note">(Thể là bản mệnh ${T[p.t].n}, Dụng là tháng ${T[q].n})</span></p>`).join("");
+ let chung;
+ if(!b)chung=`Bản mệnh là quẻ thuần nên hai lần ghép ra cùng một quẻ. Cả tháng mang trọn tính chất quẻ ${a.hx[3]}: ${y(a)}.`;
+ else{const [c,d]=b.v>a.v?[b,a]:[a,b],xa=lvPh(c.v)[1],xb=lvPh(d.v)[1];
+  chung=xb=="t-good"?`Cả hai quẻ đều thuận và bổ trợ nhau: ${c.hx[3]} (ý ${y(c)}) đi cùng ${d.hx[3]} (ý ${y(d)}). Đây là tháng nên chủ động làm việc quan trọng.`
+   :xa=="t-bad"?`Cả hai quẻ đều chưa thuận: ${c.hx[3]} (ý ${y(c)}) và ${d.hx[3]} (ý ${y(d)}). Áp lực đến từ nhiều phía, nên giữ thế thủ và tránh quyết định lớn.`
+   :xa==xb?`Hai quẻ ngang sức, không quá tốt cũng không quá xấu: ${c.hx[3]} (ý ${y(c)}) và ${d.hx[3]} (ý ${y(d)}). Giữ nhịp đều, việc đến đâu làm đến đó.`
+   :xa=="t-mid"?`Hai quẻ đều chưa thật thuận. ${c.hx[3]} mang ý ${y(c)}, còn đi được; ${d.hx[3]} mang ý ${y(d)}, là chỗ chịu áp lực nhiều hơn. Cả tháng nên đi chậm, giữ những gì đang có.`
+   :`Hai quẻ không cùng chiều. Chỗ dựa của tháng là ${c.hx[3]} (ý ${y(c)}); điều cần để ý là ${d.hx[3]} (ý ${y(d)}). Nên dựa vào mặt thuận để làm việc và phòng trước mặt còn lại.`}
+ const ho=[...new Map(qs.map(p=>[p.hu[3],p.hu])).values()].map(h=>`${h[3]} (${esc(h[5].split(".")[0].toLowerCase())})`).join(" và ");
+ const kl=lv[1]=="t-good"?"Tháng này nhìn chung thuận lợi với bản mệnh.":lv[1]=="t-mid"?"Tháng này nhìn chung bình ổn, có thuận có nghịch.":"Tháng này nhiều áp lực với bản mệnh, nên thận trọng.";
+ return `<div class="trio">${qs.map(p=>`<div class="mini que">${svgHex(p.lines,-1)}<div><b>${nm(p.hx)}</b><span>${T[q].n} (tháng) trên ${T[p.t].n} (${b?p.vt:"hai quái"} của mệnh)</span>${esc(p.hx[5]).replace(/Năm /g,"Tháng ").replace(/năm /g,"tháng ")}</div></div>`).join("")}</div>
+  <h3>Luận chung cả tháng ${m}</h3><p>${chung}</p>${the}
+  <p><span class="k">Diễn biến bên trong:</span> theo quẻ hỗ ${ho}.</p>
+  <p><span class="k">Kết luận tháng ${m}:</span> ${kl}</p>`}
+function luanThang(bm,Y){const T=TRI,ds=Array.from({length:12},(_,i)=>{const m=i+1,q=mod(m+Y,8),ph=ghepMenh(bm,q,"",""),tot=ph[0].v+ph[1].v;
+  return{m,q,qs:bm.u==bm.l?[ph[0]]:ph,lv:tot>=9?["Thuận lợi","t-good"]:tot>=6?["Bình ổn","t-mid"]:["Cần thận trọng","t-bad"]}});
  const loc=c=>ds.filter(d=>d.lv[1]==c).map(d=>d.m).join(", ")||"không có";
- const rows=ds.map(({m,q,ph,tot,lv})=>{const [a,b]=ph,du=(m+Y)%8;
-  const kl=tot>=9?"Tháng này nhìn chung thuận lợi với bản mệnh.":tot>=6?"Tháng này nhìn chung bình ổn, có thuận có nghịch.":"Tháng này nhiều áp lực với bản mệnh, nên thận trọng.";
-  const mot=a.t==b.t; // bản mệnh là quẻ thuần: hai nửa tháng trùng nhau, chỉ hiện một quẻ
-  const xu=mot?"Bản mệnh là quẻ thuần nên cả tháng chỉ có một quẻ, vận không đổi giữa đầu và cuối tháng.":a.v>b.v+1?"Đầu tháng thuận hơn cuối tháng: việc quan trọng nên làm sớm, nửa sau giữ thành quả.":b.v>a.v+1?"Đầu khó sau dễ: nửa đầu nên chuẩn bị, nửa sau mới đẩy mạnh.":"Hai nửa tháng tương đối đều nhau: giữ nhịp ổn định.";
-  return `<details class="row two ${lv[1]=="t-good"?"good":lv[1]=="t-bad"?"bad":""}"><summary><span class="d">Tháng ${m}/${Y}<small>quẻ đơn ${T[q].n} (${T[q].h})</small></span><span class="duo">${svgHex(a.lines,-1)}${mot?"":svgHex(b.lines,-1)}</span><span class="q">${a.hx[3]}${mot?"":" → "+b.hx[3]}</span><span class="tag ${lv[1]}">${lv[0]}</span></summary><div>
+ const rows=ds.map(({m,q,qs,lv})=>{const du=(m+Y)%8;
+  return `<details class="row two ${lv[1]=="t-good"?"good":lv[1]=="t-bad"?"bad":""}"><summary><span class="d">Tháng ${m}/${Y}<small>quẻ đơn ${T[q].n} (${T[q].h})</small></span><span class="duo">${qs.map(p=>svgHex(p.lines,-1)).join("")}</span><span class="q">${qs.map(p=>p.hx[3]).join(" + ")}</span><span class="tag ${lv[1]}">${lv[0]}</span></summary><div>
   <p class="note">Tháng + năm = ${m} + ${Y} = ${m+Y}, chia 8 dư ${du}${du?"":" (lấy 8)"} nên quẻ đơn của tháng là ${T[q].n}. Đặt quẻ này lên trên từng quái của quẻ bản mệnh.</p>
-  ${theGhep(mot?[{...a,ten:"Cả tháng",vt:"thượng quái và hạ quái"}]:ph,q,`tháng ${m}/${Y}`,"tháng")}
-  <p><span class="k">Kết luận tháng ${m}:</span> ${kl} ${xu}</p></div></details>`}).join("");
+  ${luanChung(qs,q,m,lv)}</div></details>`}).join("");
  return `<article class="info"><div>Quẻ bản mệnh: <b>${bm.main[3]}</b> (${T[bm.u].n} trên ${T[bm.l].n})</div><div>Tháng thuận lợi: <b class="t-good">${loc("t-good")}</b></div><div>Tháng bình ổn: <b>${loc("t-mid")}</b></div><div>Tháng cần thận trọng: <b class="t-bad">${loc("t-bad")}</b></div></article>${rows}`}
 // Quẻ năm sinh (số mệnh): thượng = năm + tháng + ngày, hạ = thêm giờ
 const banMenh=(dob,tob)=>{const [y,m,d]=dob.split("-").map(Number),h=+tob.split(":")[0],b=y+m+d;return lapQue(b,b+h,b+h)};
